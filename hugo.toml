@@ -1,0 +1,14 @@
+baseURL = "http://localhost:1313/"
+languageCode = "ko-kr"
+title = "도현의 사진첩"
+theme = "blowfish"
+
+[menu]
+  [[menu.main]]
+    name = "나의 사진첩"
+    url = "/gallery/"
+    weight = 10
+
+[params.article]
+  showReadingTime = false
+  showWordCount = false

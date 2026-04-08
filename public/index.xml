@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>도현의 사진첩</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content on 도현의 사진첩</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>ko-kr</language>
+    <copyright>© 2026 </copyright>
+    <lastBuildDate>Wed, 08 Apr 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>서울 여행 기록</title>
+      <link>http://localhost:1313/gallery/2026-04-08-%EC%84%9C%EC%9A%B8%EC%97%AC%ED%96%89/</link>
+      <pubDate>Wed, 08 Apr 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/gallery/2026-04-08-%EC%84%9C%EC%9A%B8%EC%97%AC%ED%96%89/</guid>
+      <description>&lt;p&gt;서울에서 찍은 사진입니다.&#xA;&lt;figure&gt;&lt;img&#xD;&#xA;    class=&#34;my-0 rounded-md&#34;&#xD;&#xA;    loading=&#34;lazy&#34;&#xD;&#xA;    decoding=&#34;async&#34;&#xD;&#xA;    fetchpriority=&#34;auto&#34;&#xD;&#xA;    alt=&#34;서울사진&#34;&#xD;&#xA;    width=&#34;3264&#34;&#xD;&#xA;    height=&#34;2448&#34;&#xD;&#xA;    src=&#34;http://localhost:1313/gallery/2026-04-08-%EC%84%9C%EC%9A%B8%EC%97%AC%ED%96%89/seoul_hu_7e290d381505510a.jpg&#34;&#xD;&#xA;    srcset=&#34;http://localhost:1313/gallery/2026-04-08-%EC%84%9C%EC%9A%B8%EC%97%AC%ED%96%89/seoul_hu_7e290d381505510a.jpg 800w, http://localhost:1313/gallery/2026-04-08-%EC%84%9C%EC%9A%B8%EC%97%AC%ED%96%89/seoul_hu_80e103ce071faa67.jpg 1280w&#34;&#xD;&#xA;    sizes=&#34;(min-width: 768px) 50vw, 65vw&#34;&#xD;&#xA;    data-zoom-src=&#34;http://localhost:1313/gallery/2026-04-08-%EC%84%9C%EC%9A%B8%EC%97%AC%ED%96%89/seoul.jpg&#34;&gt;&lt;/figure&gt;&#xD;&#xA;&lt;/p&gt;&#xA;&lt;p&gt;올드 카메라로 찍은것&#xA;&lt;figure&gt;&lt;img&#xD;&#xA;    class=&#34;my-0 rounded-md&#34;&#xD;&#xA;    loading=&#34;lazy&#34;&#xD;&#xA;    decoding=&#34;async&#34;&#xD;&#xA;    fetchpriority=&#34;auto&#34;&#xD;&#xA;    alt=&#34;서울사진&#34;&#xD;&#xA;    width=&#34;3264&#34;&#xD;&#xA;    height=&#34;2448&#34;&#xD;&#xA;    src=&#34;http://localhost:1313/gallery/2026-04-08-%EC%84%9C%EC%9A%B8%EC%97%AC%ED%96%89/seoul2_hu_abcd88e74071c2dc.jpg&#34;&#xD;&#xA;    srcset=&#34;http://localhost:1313/gallery/2026-04-08-%EC%84%9C%EC%9A%B8%EC%97%AC%ED%96%89/seoul2_hu_abcd88e74071c2dc.jpg 800w, http://localhost:1313/gallery/2026-04-08-%EC%84%9C%EC%9A%B8%EC%97%AC%ED%96%89/seoul2_hu_dff0cc58d663ad65.jpg 1280w&#34;&#xD;&#xA;    sizes=&#34;(min-width: 768px) 50vw, 65vw&#34;&#xD;&#xA;    data-zoom-src=&#34;http://localhost:1313/gallery/2026-04-08-%EC%84%9C%EC%9A%B8%EC%97%AC%ED%96%89/seoul2.jpg&#34;&gt;&lt;/figure&gt;&#xD;&#xA;&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>뮌헨 여행 기록</title>
+      <link>http://localhost:1313/gallery/%EB%AE%8C%ED%97%A8-%EC%97%AC%ED%96%89/</link>
+      <pubDate>Sat, 04 Oct 2025 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/gallery/%EB%AE%8C%ED%97%A8-%EC%97%AC%ED%96%89/</guid>
+      <description>&lt;p&gt;&lt;figure&gt;&lt;img&#xD;&#xA;    class=&#34;my-0 rounded-md&#34;&#xD;&#xA;    loading=&#34;lazy&#34;&#xD;&#xA;    decoding=&#34;async&#34;&#xD;&#xA;    fetchpriority=&#34;auto&#34;&#xD;&#xA;    alt=&#34;&#34;&#xD;&#xA;    width=&#34;6000&#34;&#xD;&#xA;    height=&#34;3376&#34;&#xD;&#xA;    src=&#34;http://localhost:1313/gallery/%EB%AE%8C%ED%97%A8-%EC%97%AC%ED%96%89/mun_hu_8bdec59c5aa6b1eb.jpg&#34;&#xD;&#xA;    srcset=&#34;http://localhost:1313/gallery/%EB%AE%8C%ED%97%A8-%EC%97%AC%ED%96%89/mun_hu_8bdec59c5aa6b1eb.jpg 800w, http://localhost:1313/gallery/%EB%AE%8C%ED%97%A8-%EC%97%AC%ED%96%89/mun_hu_613e1b49b9408a82.jpg 1280w&#34;&#xD;&#xA;    sizes=&#34;(min-width: 768px) 50vw, 65vw&#34;&#xD;&#xA;    data-zoom-src=&#34;http://localhost:1313/gallery/%EB%AE%8C%ED%97%A8-%EC%97%AC%ED%96%89/mun.jpg&#34;&gt;&lt;/figure&gt;&#xD;&#xA;&#xA;뮌헨 근처 아우크스부르크에서 찍은 사진입니다.&lt;/p&gt;</description>
+      
+    </item>
+    
+  </channel>
+</rss>
