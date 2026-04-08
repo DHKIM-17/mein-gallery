@@ -1,4 +1,4 @@
-baseURL = "http://localhost:1313/"
+baseURL = "https://dhgallery.netlify.app/"
 languageCode = "ko-kr"
 title = "도현의 사진첩"
 theme = "blowfish"
